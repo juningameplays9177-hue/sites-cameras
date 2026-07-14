@@ -1,0 +1,60 @@
+403 FORBIDDEN (openresty) — O QUE FAZER
+=========================================
+
+O site antigo ainda funciona (/login = OK).
+O UPLOAD pelo navegador está BLOQUEADO pelo firewall da Hostinger.
+
+SOLUÇÃO 1 — FTP (FileZilla) [RECOMENDADO]
+-----------------------------------------
+1. hPanel → Arquivos → Contas FTP → Criar conta FTP
+   Anote: Host, Usuário, Senha, Porta (21)
+
+2. Baixe FileZilla: https://filezilla-project.org/
+
+3. Conectar:
+   Host: ftp.hostinger.com  (ou o host que aparecer no hPanel)
+   Usuário: seu usuário FTP
+   Senha: sua senha FTP
+   Porta: 21
+
+4. Lado direito (servidor): entre em public_html
+
+5. Lado esquerdo (PC): abra
+   C:\Users\junin\horyzon-security\ENVIAR-PARA-HOSTINGER
+
+6. Arraste TODOS os arquivos e pastas para public_html
+   (ou só horyzon-site.zip e extraia pelo Gerenciador depois)
+
+7. Teste: .../versao.php
+
+
+SOLUÇÃO 2 — Criar arquivo NO EDITOR (sem Upload)
+------------------------------------------------
+NÃO use o botão "Upload" nem envie ZIP pelo navegador.
+
+1. Gerenciador de arquivos → public_html
+2. + Novo arquivo → nome: teste.txt
+3. Digite: ok → Salvar
+4. Abra no navegador: .../teste.txt
+
+Se teste.txt funcionar:
+→ Crie versao.php pelo editor (+ Novo arquivo)
+→ Cole conteúdo do Bloco de Notas → Salvar
+
+Se teste.txt também der 403:
+→ Use FTP (Solução 1) ou chat Hostinger.
+
+
+SOLUÇÃO 3 — Chat Hostinger
+---------------------------
+Peça:
+"Upload no File Manager retorna 403 openresty. Preciso enviar
+ arquivos PHP para public_html. Podem desativar ModSecurity
+ ou liberar meu IP?"
+
+SOLUÇÃO 4 — Usar só no PC (enquanto isso)
+------------------------------------------
+cd C:\Users\junin\horyzon-security
+.\iniciar_agente_silencioso.bat
+.\iniciar.bat
+Acesse: http://127.0.0.1:8080

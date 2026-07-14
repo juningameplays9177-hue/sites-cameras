@@ -1,0 +1,18 @@
+CORREÇÃO — NÃO CONECTA AO PC
+==============================
+
+NO SEU PC (obrigatório antes do login no site):
+  Clique duplo: iniciar_tudo.bat
+  (ou iniciar_agente_silencioso.bat)
+
+NA HOSTINGER — envie PATCH-CONEXAO.zip e extraia em public_html:
+  index.php
+  static/js/auth.js
+  views/camera_starting.php
+  views/pc_server_setup.php
+  tools/pc_agent.py  (só no PC, não precisa na Hostinger)
+
+Depois: F5 no site → login teste / teste123
+
+Se aparecer "Agente local não encontrado":
+  → Rode iniciar_tudo.bat no PC e tente de novo.

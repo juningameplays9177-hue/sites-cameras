@@ -1,0 +1,2 @@
+Upload funcionou! Pasta correta: public_html
+Data: 2026-07-14 11:28

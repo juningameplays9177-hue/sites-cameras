@@ -1,0 +1,35 @@
+HORYZON SECURITY — DEPLOY HOSTINGER (sistema nativo, sem PC)
+============================================================
+
+PROBLEMA: tela "Iniciando Sistema" pedindo iniciar_acesso_publico.bat
+CAUSA:   arquivos antigos ainda na Hostinger (modo PC + Cloudflare)
+
+SOLUÇÃO: enviar deploy-hostinger.zip para public_html (substituir tudo)
+
+PASSO A PASSO
+-------------
+1. No PC, abra a pasta: C:\Users\junin\horyzon-security
+2. Envie o arquivo deploy-hostinger.zip para a Hostinger (File Manager)
+3. Extraia dentro de public_html (substituir arquivos existentes)
+4. Abra no navegador: https://whitesmoke-koala-591025.hostingersite.com/check.php
+   - Deve mostrar: "camera_mode": "native" e "Sistema nativo OK"
+5. Login admin / admin123 → Admin → + Nova câmera → cadastre URL da câmera
+6. Acesse /dashboard — painel próprio do site (sem PC)
+
+CONFIG (config.php) — já configurado:
+-------------------------------------
+  $cameraMode = 'native';
+  $siteUrl = 'https://whitesmoke-koala-591025.hostingersite.com';
+  MySQL: u494944867_camera
+
+NÃO PRECISA MAIS:
+-----------------
+  x iniciar_acesso_publico.bat
+  x Cloudflare trycloudflare.com
+  x $cameraIpRemoto
+  x PC ligado 24h
+
+TESTE RÁPIDO
+------------
+  https://whitesmoke-koala-591025.hostingersite.com/check.php
+  https://whitesmoke-koala-591025.hostingersite.com/api/system/health (após login)

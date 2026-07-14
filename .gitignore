@@ -1,0 +1,37 @@
+# Dados locais e logs
+data/*.log
+data/*.db
+data/tunnel_err.log
+data/tunnel_url.txt
+data/pc_username.txt
+data/auto_start.log
+data/sync_daemon.log
+data/pc_agent.log
+data/pc_agent_start.lock
+data/pc_server_bat.lock
+
+# Binarios
+bin/cloudflared.exe
+
+# Config com credenciais (use config.example.php)
+config.php
+**/config.php
+!config.example.php
+ftp-config.json
+
+# ZIPs de deploy
+*.zip
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Backups de config
+config.yaml.bak.*
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

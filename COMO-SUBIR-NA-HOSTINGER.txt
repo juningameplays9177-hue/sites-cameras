@@ -1,0 +1,51 @@
+╔══════════════════════════════════════════════════════════╗
+║  HORYZON — SÓ FAZER UPLOAD NA HOSTINGER                  ║
+╚══════════════════════════════════════════════════════════╝
+
+PASTA PARA ENVIAR (conteúdo dentro de public_html):
+  C:\Users\junin\horyzon-security\UPLOAD-HOSTINGER
+
+OU ENVIE O ZIP:
+  C:\Users\junin\horyzon-security\UPLOAD-HOSTINGER.zip
+
+
+PASSO A PASSO (3 passos)
+------------------------
+
+1) hPanel → Arquivos → Gerenciador de arquivos → public_html
+
+2) Envie o arquivo UPLOAD-HOSTINGER.zip
+   → Clique direito no zip → Extrair → Substituir tudo
+
+   (Se zip der 403: envie pasta por pasta — lib, views, static —
+    depois os .php da raiz)
+
+3) Teste no navegador:
+   https://whitesmoke-koala-591025.hostingersite.com/versao.php
+
+   Deve aparecer JSON com "pc_server".
+
+
+ESTRUTURA CORRETA EM public_html
+---------------------------------
+public_html/
+  index.php
+  config.php
+  versao.php
+  lib/
+  views/
+  static/
+
+
+NO SEU PC (para câmeras funcionarem)
+------------------------------------
+Execute uma vez:
+  iniciar_agente_silencioso.bat
+
+Login: teste / teste123
+
+
+SE DER 403 NO UPLOAD
+--------------------
+Use FTP (FileZilla) — arraste a pasta UPLOAD-HOSTINGER
+para public_html. Veja ftp-config.example.json

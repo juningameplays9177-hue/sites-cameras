@@ -1,0 +1,10 @@
+# Túnel fixo para o AGENTE (porta 8765) — URL permanente para $pcAgentUrl
+# Renomeie para cloudflare-agent-config.yml e ajuste tunnel + hostname.
+
+tunnel: horyzon-agent
+credentials-file: C:\Users\junin\horyzon-security\data\cloudflare-agent-credentials.json
+
+ingress:
+  - hostname: agent.seudominio.com
+    service: http://127.0.0.1:8765
+  - service: http_status:404

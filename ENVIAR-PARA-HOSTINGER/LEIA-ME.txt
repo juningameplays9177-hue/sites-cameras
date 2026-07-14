@@ -1,0 +1,46 @@
+HORYZON — UPLOAD JUNTO NA HOSTINGER
+===================================
+
+Pasta para enviar: ENVIAR-PARA-HOSTINGER (esta pasta inteira)
+Destino na Hostinger: public_html (conteúdo DENTRO, não a pasta em si)
+
+OPÇÃO A — ZIP (mais rápido)
+---------------------------
+1. Envie o arquivo: C:\Users\junin\horyzon-security\horyzon-site.zip
+2. public_html → Extrair → substituir arquivos
+3. Teste: https://whitesmoke-koala-591025.hostingersite.com/versao.php
+
+OPÇÃO B — Upload da pasta (FTP / Gerenciador)
+---------------------------------------------
+Envie TUDO que está nesta pasta para public_html:
+  index.php, config.php, versao.php, check.php
+  pastas: lib, views, static, tools
+
+OPÇÃO C — Arquivo por arquivo (se der 403)
+------------------------------------------
+Ordem:
+  1. versao.php
+  2. config.php
+  3. index.php
+  4. views/camera_starting.php
+  5. views/terms_pc_server.php
+  6. views/pc_server_setup.php
+  7. lib/bootstrap.php
+  8. lib/PcServerLauncher.php
+  9. lib/Database.php
+  10. static/js/auth.js
+  (+ demais arquivos desta pasta se quiser 100%)
+
+OPÇÃO D — instalar.php (1 arquivo, se upload passar)
+----------------------------------------------------
+Cole instalar.php em public_html e abra:
+  .../instalar.php?senha=admin123
+Depois APAGUE instalar.php.
+
+VALIDAR
+-------
+versao.php deve mostrar: "Sistema NOVO (pc_server)"
+Login: teste / teste123  |  admin / admin123
+
+No PC do usuário (obrigatório para câmeras):
+  iniciar_agente_silencioso.bat

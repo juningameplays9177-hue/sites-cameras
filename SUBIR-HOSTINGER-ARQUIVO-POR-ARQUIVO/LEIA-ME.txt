@@ -1,0 +1,29 @@
+PATCH MINIMO — sem instalar.php (evita bloqueio 403)
+====================================================
+
+Ordem sugerida (copiar/colar no Gerenciador de arquivos):
+
+1. versao.php          → public_html/versao.php
+   Teste: .../versao.php  (deve mostrar JSON "pc_server")
+
+2. config.php          → public_html/config.php  (substituir)
+
+3. index.php           → public_html/index.php  (substituir)
+
+4. views/camera_starting.php
+5. views/terms_pc_server.php
+6. views/pc_server_setup.php
+
+7. lib/bootstrap.php
+8. lib/PcServerLauncher.php
+9. lib/Database.php
+
+10. static/js/auth.js
+
+COMO COLAR CADA ARQUIVO
+-----------------------
+hPanel → Arquivos → Gerenciador de arquivos → public_html
+→ abra o arquivo existente (ou + Novo arquivo na pasta certa)
+→ apague tudo → cole do Bloco de Notas → Salvar
+
+OU use patch-minimo.zip (na pasta horyzon-security) com FTP.

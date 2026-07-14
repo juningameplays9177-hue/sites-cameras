@@ -1,0 +1,18 @@
+RewriteEngine On
+RewriteBase /
+
+# Arquivos estáticos e PHP direto (check.php)
+RewriteCond %{REQUEST_URI} ^/static/ [OR]
+RewriteCond %{REQUEST_FILENAME} -f
+RewriteRule ^ - [L]
+
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+# Demais rotas → index.php
+RewriteRule ^ index.php [QSA,L]
+
+# Hostinger: evitar bloqueio de APIs JSON
+<IfModule mod_headers.c>
+  Header set Access-Control-Allow-Credentials "true"
+</IfModule>

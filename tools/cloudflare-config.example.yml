@@ -1,0 +1,10 @@
+# Túnel fixo (URL permanente) — use depois de: cloudflared tunnel login
+# Renomeie para cloudflare-config.yml e ajuste tunnel + hostname.
+
+tunnel: horyzon-camera
+credentials-file: C:\Users\junin\horyzon-security\data\cloudflare-credentials.json
+
+ingress:
+  - hostname: camera.seudominio.com
+    service: http://127.0.0.1:5000
+  - service: http_status:404

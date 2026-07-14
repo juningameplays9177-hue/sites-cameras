@@ -1,0 +1,26 @@
+<?php
+$pageTitle = 'Acesso Bloqueado — Horyzon Security';
+$bodyClass = 'status-page';
+$displayName = htmlspecialchars($user['full_name'] ?: $user['username'], ENT_QUOTES, 'UTF-8');
+ob_start();
+?>
+<div class="status-container">
+  <div class="status-card blocked">
+    <div class="status-icon">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
+        <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+      </svg>
+    </div>
+    <h1>Acesso Bloqueado</h1>
+    <p>Olá, <strong><?= $displayName ?></strong>.</p>
+    <p>Seu acesso ao sistema foi <strong>bloqueado</strong> pelo administrador. Entre em contato para mais informações.</p>
+    <div class="status-actions">
+      <button class="btn btn-ghost" onclick="logout()">Sair</button>
+    </div>
+  </div>
+</div>
+<?php
+$content = ob_get_clean();
+$extraScripts = '<script src="/static/js/auth.js"></script>';
+require __DIR__ . '/layout.php';

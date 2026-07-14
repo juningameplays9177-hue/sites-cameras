@@ -1,0 +1,26 @@
+PASTA SÓ PARA SUBIR O INSTALADOR NA HOSTINGER
+=============================================
+
+Conteúdo: instalar.php (1 arquivo)
+
+PASSO A PASSO
+-------------
+
+1. hPanel → Websites → seu site → Gerenciador de arquivos → public_html
+
+2. Envie APENAS o arquivo: instalar.php
+   (deve ficar em public_html/instalar.php — na raiz do site)
+
+3. Se o upload der 403:
+   - Use "+ Novo arquivo" → nome instalar.php
+   - Abra instalar.php no Bloco de Notas (Ctrl+A, Ctrl+C)
+   - Cole no editor da Hostinger → Salvar
+
+4. Abra no navegador:
+   https://whitesmoke-koala-591025.hostingersite.com/instalar.php?senha=admin123
+
+5. Quando aparecer "Horyzon instalado!" → APAGUE instalar.php
+
+6. Teste: https://whitesmoke-koala-591025.hostingersite.com/versao.php
+
+Login: admin / admin123  |  teste / teste123
